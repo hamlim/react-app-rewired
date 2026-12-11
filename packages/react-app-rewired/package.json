@@ -10,7 +10,7 @@
     "react-scripts": "^1.0.6"
   },
   "dependencies": {
-    "cross-spawn": "^5.1.0",
+    "cross-spawn": "^6.0.8",
     "dotenv": "^4.0.0"
   },
   "repository": {
